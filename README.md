@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../0_Tensors/imgs/banner_0.png" alt="Piscine Deep Learning — 2 · Vision" width="100%">
+  <img src="../2_Vision/imgs/banner_0.png" alt="Piscine Deep Learning — 2 · Vision" width="100%">
 </p>
 
 > **Resumen:** enseñamos a una red a ver con convoluciones, pooling y modelos
@@ -13,16 +13,17 @@
 
 ## 🧭 Índice
 
-- [Auditoría del subject](#-subject-audit--auditoría-del-subject)
-- [Prólogo](#-prólogo)
-- [Reglas generales](#-reglas-generales)
-- [Ejercicios](#-ejercicios)
+- [🧭 Índice](#-índice)
+- [🔎 Subject audit / Auditoría del subject](#-subject-audit--auditoría-del-subject)
+- [📖 Prólogo](#-prólogo)
+- [📋 Reglas generales](#-reglas-generales)
+- [🏋️ Ejercicios](#️-ejercicios)
   - [Exercise 00 — Load images](#exercise-00--load-images)
   - [Exercise 01 — Convolution and pooling](#exercise-01--convolution-and-pooling)
   - [Exercise 02 — Build a CNN](#exercise-02--build-a-cnn)
   - [Exercise 03 — Evaluate](#exercise-03--evaluate)
   - [Exercise 04 — Transfer learning](#exercise-04--transfer-learning)
-- [Comprobación local](#-comprobación-local)
+- [🧪 Comprobación local](#-comprobación-local)
 
 **Ruta:** [← Networks](../1_Networks/README.md) ·
 [🏠 Índice de la piscine](../README.md) · [Sequences →](../3_Sequences/README.md)
